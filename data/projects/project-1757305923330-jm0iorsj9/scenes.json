@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "projectId": "project-1757305923330-jm0iorsj9",
+    "prompt": "{{小英雄}}站在家门口，手中拿着一张古老的藏宝图，眼中闪烁着兴奋的光芒，准备开始一场伟大的冒险",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "excited",
+    "timeOfDay": "day",
+    "action": "standing",
+    "background": "温馨的家门口，阳光明媚",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 2,
+    "projectId": "project-1757305923330-jm0iorsj9",
+    "prompt": "{{小英雄}}在茂密的森林中迷路了，周围是高大的树木和神秘的阴影，看起来有些害怕但依然勇敢",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "surprised",
+    "timeOfDay": "day",
+    "action": "walking",
+    "background": "茂密的森林，阳光透过树叶洒下",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 3,
+    "projectId": "project-1757305923330-jm0iorsj9",
+    "prompt": "{{小英雄}}遇到了{{小兔子}}，{{小兔子}}正在吃胡萝卜，它们很快成为了好朋友",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "happy",
+    "timeOfDay": "day",
+    "action": "sitting",
+    "background": "森林中的小空地，有野花和蘑菇",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 4,
+    "projectId": "project-1757305923330-jm0iorsj9",
+    "prompt": "{{小英雄}}和{{小兔子}}一起找到了闪闪发光的宝藏箱，里面装满了金币和宝石，他们非常开心",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "excited",
+    "timeOfDay": "sunset",
+    "action": "jumping",
+    "background": "山洞深处，夕阳的余晖照进来",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 5,
+    "projectId": "project-1757305923330-jm0iorsj9",
+    "prompt": "{{小英雄}}和{{小兔子}}一起回到家中，分享他们的冒险故事，家人为他们感到骄傲",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "happy",
+    "timeOfDay": "night",
+    "action": "standing",
+    "background": "温馨的家中，温暖的灯光",
+    "variations": [],
+    "editHistory": []
+  }
+]

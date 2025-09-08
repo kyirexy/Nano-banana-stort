@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1757293277008,
+    "projectId": "project-1757293274778-wt9bjbduh",
+    "prompt": "The hero begins their journey in a mysterious land",
+    "generated": true,
+    "imageUrl": "./images/scene-1757293277008.png",
+    "mood": "happy",
+    "timeOfDay": "day",
+    "action": "standing",
+    "background": "",
+    "variations": [
+      "./images/variations/scene-1757293277008-var-0.png"
+    ],
+    "editHistory": []
+  },
+  {
+    "id": 1757293277558,
+    "projectId": "project-1757293274778-wt9bjbduh",
+    "prompt": "The hero begins their journey in a mysterious land",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "happy",
+    "timeOfDay": "day",
+    "action": "standing",
+    "background": "",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 1757293278045,
+    "projectId": "project-1757293274778-wt9bjbduh",
+    "prompt": "They encounter challenges and meet allies",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "happy",
+    "timeOfDay": "day",
+    "action": "standing",
+    "background": "",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 1757293278592,
+    "projectId": "project-1757293274778-wt9bjbduh",
+    "prompt": "They encounter challenges and meet allies",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "happy",
+    "timeOfDay": "day",
+    "action": "standing",
+    "background": "",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 1757293279136,
+    "projectId": "project-1757293274778-wt9bjbduh",
+    "prompt": "The final confrontation with the main antagonist",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "happy",
+    "timeOfDay": "day",
+    "action": "standing",
+    "background": "",
+    "variations": [],
+    "editHistory": []
+  },
+  {
+    "id": 1757293279730,
+    "projectId": "project-1757293274778-wt9bjbduh",
+    "prompt": "The final confrontation with the main antagonist",
+    "generated": false,
+    "imageUrl": "",
+    "mood": "happy",
+    "timeOfDay": "day",
+    "action": "standing",
+    "background": "",
+    "variations": [],
+    "editHistory": []
+  }
+]

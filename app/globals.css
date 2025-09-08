@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.98 0.02 142); /* Light green backdrop */
+  --foreground: oklch(0.25 0.01 220); /* Dark gray text */
+  --card: oklch(1 0 0); /* White card backgrounds */
+  --card-foreground: oklch(0.25 0.01 220); /* Dark gray card text */
+  --popover: oklch(0.99 0.01 142); /* Semi-transparent light green */
+  --popover-foreground: oklch(0.25 0.01 220); /* Dark gray popover text */
+  --primary: oklch(0.45 0.15 142); /* Green primary (#15803d equivalent) */
+  --primary-foreground: oklch(0.98 0.01 142); /* Light text on primary */
+  --secondary: oklch(0.75 0.18 120); /* Bright green secondary (#84cc16 equivalent) */
+  --secondary-foreground: oklch(0.25 0.01 220); /* Dark gray secondary text */
+  --muted: oklch(0.92 0.01 220); /* Light gray muted */
+  --muted-foreground: oklch(0.45 0.01 220); /* Medium gray muted text */
+  --accent: oklch(0.35 0.12 200); /* Cyan accent (#164e63 equivalent) */
+  --accent-foreground: oklch(0.98 0.01 142); /* Light text on accent */
+  --destructive: oklch(0.55 0.22 25); /* Red destructive */
+  --destructive-foreground: oklch(0.98 0.01 142); /* Light text on destructive */
+  --border: oklch(0.85 0.01 220); /* Light gray borders */
+  --input: oklch(1 0 0); /* White input fields */
+  --ring: oklch(0.45 0.15 142 / 0.5); /* Soft green focus rings */
+  --chart-1: oklch(0.75 0.18 120); /* Bright green */
+  --chart-2: oklch(0.45 0.15 142); /* Primary green */
+  --chart-3: oklch(0.35 0.12 200); /* Cyan */
+  --chart-4: oklch(0.65 0.18 85); /* Yellow */
+  --chart-5: oklch(0.55 0.22 25); /* Red */
+  --radius: 0.5rem; /* Modern rounded corners */
+  --sidebar: oklch(1 0 0); /* White sidebar */
+  --sidebar-foreground: oklch(0.25 0.01 220); /* Dark gray sidebar text */
+  --sidebar-primary: oklch(0.45 0.15 142); /* Green primary in sidebar */
+  --sidebar-primary-foreground: oklch(0.98 0.01 142); /* Light text on sidebar primary */
+  --sidebar-accent: oklch(0.75 0.18 120); /* Bright green sidebar accent */
+  --sidebar-accent-foreground: oklch(0.25 0.01 220); /* Dark text on sidebar accent */
+  --sidebar-border: oklch(0.85 0.01 220); /* Light gray sidebar borders */
+  --sidebar-ring: oklch(0.45 0.15 142 / 0.5); /* Soft green sidebar focus rings */
+}
+
+.dark {
+  --background: oklch(0.08 0.01 220); /* Very dark background */
+  --foreground: oklch(0.95 0.01 142); /* Light green-tinted text */
+  --card: oklch(0.12 0.01 220); /* Dark card background */
+  --card-foreground: oklch(0.95 0.01 142); /* Light card text */
+  --popover: oklch(0.12 0.01 220); /* Dark popover */
+  --popover-foreground: oklch(0.95 0.01 142); /* Light popover text */
+  --primary: oklch(0.65 0.18 142); /* Brighter green for dark mode */
+  --primary-foreground: oklch(0.08 0.01 220); /* Dark text on primary */
+  --secondary: oklch(0.25 0.05 220); /* Dark secondary */
+  --secondary-foreground: oklch(0.95 0.01 142); /* Light secondary text */
+  --muted: oklch(0.18 0.01 220); /* Dark muted */
+  --muted-foreground: oklch(0.65 0.01 220); /* Medium gray muted text */
+  --accent: oklch(0.55 0.15 200); /* Brighter cyan for dark mode */
+  --accent-foreground: oklch(0.95 0.01 142); /* Light accent text */
+  --destructive: oklch(0.45 0.18 25); /* Darker red for dark mode */
+  --destructive-foreground: oklch(0.95 0.01 142); /* Light destructive text */
+  --border: oklch(0.25 0.01 220); /* Dark borders */
+  --input: oklch(0.18 0.01 220); /* Dark input fields */
+  --ring: oklch(0.65 0.18 142 / 0.5); /* Bright green focus rings */
+  --chart-1: oklch(0.55 0.2 264); /* Purple for dark charts */
+  --chart-2: oklch(0.7 0.17 162); /* Teal for dark charts */
+  --chart-3: oklch(0.77 0.19 70); /* Orange for dark charts */
+  --chart-4: oklch(0.63 0.27 304); /* Pink for dark charts */
+  --chart-5: oklch(0.65 0.25 16); /* Red-orange for dark charts */
+  --sidebar: oklch(0.15 0.01 220); /* Dark sidebar */
+  --sidebar-foreground: oklch(0.95 0.01 142); /* Light sidebar text */
+  --sidebar-primary: oklch(0.65 0.18 142); /* Bright green sidebar primary */
+  --sidebar-primary-foreground: oklch(0.08 0.01 220); /* Dark text on sidebar primary */
+  --sidebar-accent: oklch(0.25 0.05 220); /* Dark sidebar accent */
+  --sidebar-accent-foreground: oklch(0.95 0.01 142); /* Light sidebar accent text */
+  --sidebar-border: oklch(0.25 0.01 220); /* Dark sidebar borders */
+  --sidebar-ring: oklch(0.65 0.18 142 / 0.5); /* Bright green sidebar focus rings */
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
